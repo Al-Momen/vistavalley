@@ -1,0 +1,319 @@
+{
+    "banner": {
+        "builder": true,
+        "no_selection": true,
+        "name": "Banner Section",
+        "content": {
+            "title": "text",
+            "heading": "text",
+            "short_details": "text",
+            "button_title": "text",
+            "button_link": "text",
+            "button_icon": "icon",
+            "video": "video"
+        }
+    },
+
+    "villas": {
+        "builder": true,
+        "no_selection": false,
+        "name": "Suites & Villas Section",
+        "content": {
+            "heading": "text",
+            "short_description": "text",
+            "button_title": "text",
+            "button_icon": "icon"
+        }
+    },
+
+    "villa_page": {
+        "builder": true,
+        "no_selection": true,
+        "name": "Villas Page Section",
+        "content": {
+            "title": "text",
+            "heading": "text",
+            "sub_heading": "text",
+            "short_description": "text",
+            "images": {
+                "background_image": {
+                    "size": "1920x890"
+                }
+            }
+        }
+    },
+
+    "why_choose_us": {
+        "builder": true,
+        "name": "Choose Us Section",
+        "content": {
+            "heading": "text",
+            "title": "text",
+            "short_details": "text",
+            "description": "textarea",
+            "images": {
+                "image_one": {
+                    "size": "530x335"
+                },
+                "image_two": {
+                    "size": "530x335"
+                }
+            }
+        }
+    },
+
+    "offer": {
+        "builder": true,
+        "name": "Offer Section",
+        "content": {
+            "heading": "text",
+            "short_details": "text"
+        }
+    },
+
+    "service": {
+        "builder": true,
+        "name": "Services Section",
+        "content": {
+            "heading": "text",
+            "short_details": "text",
+            "description": "textarea"
+        },
+        "element": {
+            "title": "text",
+            "images": {
+                "image": {
+                    "size": "400x285"
+                }
+            },
+            "modal": false
+        }
+    },
+
+    "amenities_and_services": {
+        "builder": true,
+        "name": "Amenities and Services",
+        "content": {
+            "title": "text",
+            "heading": "text"
+        },
+        "element": {
+            "title": "text",
+            "heading": "text",
+            "description": "textarea-rich",
+            "button_name": "text",
+            "button_icon": "icon",
+            "images": {
+                "image": {
+                    "size": "676x520"
+                }
+            },
+            "modal": false
+        }
+    },
+
+    "gallery": {
+        "builder": true,
+        "name": "Galley Section",
+        "content": {
+            "heading": "text",
+            "short_details": "text",
+            "description": "textarea",
+
+            "button_icon": "icon"
+        },
+        "element": {
+            "images": {
+                "image": {
+                    "size": "800x475"
+                }
+            },
+            "modal": false
+        }
+    },
+
+    "testimonials": {
+        "builder": true,
+        "name": "Testimonials Section",
+        "content": {
+            "heading": "text",
+            "short_details": "text"
+        },
+        "element": {
+            "images": {
+                "image": {
+                    "size": "210x210"
+                }
+            },
+            "name": "text",
+            "short_description": "textarea",
+            "modal": false
+        }
+    },
+
+    "reservation": {
+        "builder": true,
+        "name": "Reservation Section",
+        "content": {
+            "title": "text",
+            "heading": "text",
+            "short_details": "text",
+            "button_title": "text",
+            "button_link": "text",
+            "button_icon": "icon",
+            "images": {
+                "background_image": {
+                    "size": "1920x700"
+                }
+            }
+        }
+    },
+
+    "newsletter": {
+        "builder": true,
+        "name": "Newsletter Section",
+        "content": {
+            "heading": "text",
+            "short_details": "text",
+            "subscription_title": "text",
+            "subscription_button_name": "text",
+            "subscription_disclaimer": "text"
+        }
+    },
+
+    "about": {
+        "builder": true,
+        "name": "About Us",
+        "no_selection": true,
+        "content": {
+            "images": {
+                "background_image": {
+                    "size": "1920x890"
+                }
+            },
+            "heading": "text",
+            "title": "text",
+            "description": "textarea-rich"
+        }
+    },
+
+    "about_gallery": {
+        "builder": true,
+        "name": "About Gallery",
+
+        "element": {
+            "images": {
+                "image": {
+                    "size": "900x300"
+                }
+            },
+            "modal": false
+        }
+    },
+
+    "about_feature": {
+        "builder": true,
+        "name": "About Features",
+        "content": {
+            "title": "text",
+            "heading": "text",
+            "description": "textarea-rich",
+            "images": {
+                "image_one": {
+                    "size": "640x500"
+                },
+                "image_two": {
+                    "size": "525x365"
+                }
+            },
+            "about__quote": "text"
+        }
+    },
+
+    "blog": {
+        "builder": true,
+        "name": "Blog Section",
+        "content": {
+            "heading": "text",
+            "subheading": "text",
+            "short_description": "textarea"
+        },
+        "element": {
+            "images": {
+                "blog_image": {
+                    "size": "1920x890",
+                    "thumb": "640x295"
+                }
+            },
+            "blog_category_name": "text",
+            "title": "text",
+            "description": "textarea-rich",
+            "modal": false
+        }
+    },
+
+    "policy_pages": {
+        "builder": false,
+        "no_selection": true,
+        "name": "Policy Pages",
+        "element": {
+            "title": "text",
+            "details": "textarea-rich",
+            "modal": false
+        }
+    },
+
+    "social_icon": {
+        "builder": true,
+        "no_selection": true,
+        "name": "Social Icons",
+        "element": {
+            "title": "text",
+            "social_icon": "icon",
+            "url": "text",
+            "modal": false
+        }
+    },
+
+    "contact_us": {
+        "builder": true,
+        "no_selection": true,
+        "name": "Contact Us",
+        "content": {
+            "title": "text",
+            "short_details": "text",
+            "address": "text",
+            "email_address": "text",
+            "contact_number": "text",
+            "whatsapp_number": "text",
+            "reservation_number": "text",
+            "reservation_email": "text",
+            "button_name": "text",
+            "latitude": "text",
+            "longitude": "text",
+            "website_footer": "textarea-rich"
+        }
+    },
+
+    "footer_company_links": {
+        "builder": true,
+        "no_selection": true,
+        "name": "Footer - Company Links",
+        "element": {
+            "title": "text",
+            "url": "text",
+            "modal": true
+        }
+    },
+
+    "footer_policy_term_links": {
+        "builder": true,
+        "no_selection": true,
+        "name": "Policy & Terms Links",
+        "element": {
+            "title": "text",
+            "url": "text",
+            "modal": true
+        }
+    }
+}
